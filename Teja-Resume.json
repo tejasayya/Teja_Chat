@@ -1,0 +1,183 @@
+{
+  "name": "Teja S",
+  "contact": {
+    "email": "reachteja.s9@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/tejaswop9/",
+    "huggingface": "https://www.huggingface.co/TejaSayya",
+    "Leetcode": "https://leetcode.com/Teja_Sayya/",
+    "Github": "https://www.github.com/tejasayya"
+  },
+  "summary": "Software Engineer @ CVS health, with experience in microservices, cloud computing, AI/ML, and scalable backend systems. AI Agents , MCP Servers, ML Models",
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "CVS Health",
+      "duration": "March 2025 – Present",
+      "responsibilities": [
+        "In Pharmacy Care Platform Team, I Rebuilt prescription processing systems by decomposing 3 Java monoliths into 9+ Spring Boot microservices deployed on GCP Kubernetes Engine. Implemented Docker containerization and GCP Pub/Sub for event-driven communication between services.",
+        "Developed real-time patient data APIs using Java multithreading (CompletableFuture) and Spring WebFlux, enabling concurrent processing of eligibility checks and drug pricing requests.",
+        "Redesigned GCP BigQuery schemas using partitioning and denormalization techniques, optimizing historical claims analytics. Reduced complex query latency from 12 minutes to 45 seconds.",
+        "Engineered Redis caching solutions for UI/backend layers to cache frequently accessed patient records and formulary data, implementing cache-aside patterns with TTL policies.",
+        "Migrated Oracle databases to GCP Cloud SQL with read replicas and connection pooling. Reduced query latency by 40% while handling 2M+ daily transactions.",
+        "Implemented JWE/OAuth 2.0 security for PHI data in APIs and automated HIPAA compliance checks in CI/CD pipelines using GCP Security Command Center.",
+        "Currently leading backend refactoring to align with optimized database schemas, including JPA entity redesign and Hibernate optimization."
+      ]
+    },
+    {
+      "title": "Software Engineer (Client: Verizon)",
+      "company": "Infosys",
+      "duration": "Oct 2022 – Dec 2023",
+      "responsibilities": [
+        "Worked in the Network Orchestration Team using Spring WebFlux and TMF921 APIs to develop 5G network slicing solutions that automate resource allocation and drive dynamic connectivity",
+        "Transformed legacy Java EE systems into modern Spring Boot microservices, dramatically enhancing scalability and deployment efficiency for critical network applications.",
+        "Orchestrated containerized network functions on Kubernetes for Verizon’s 5G/IoT infrastructure, streamlining the deployment and management of essential communication services.",
+        "Built robust RESTful APIs with Java 11+ and Spring Boot to support voice and data services, enabling seamless real-time communication across the network.",
+        "Designed Kafka-based workflows to handle network alarms and IoT telemetry with fault tolerance, ensuring reliable monitoring and rapid response.",
+        "Optimized database integrations by leveraging JPA/Hibernate with Oracle and PostgreSQL, boosting performance for high-volume transactional systems."
+      ]
+    },
+    {
+      "title": "Software Developer (Client: CVS Health)",
+      "company": "Infosys",
+      "duration": "May 2021 – Oct 2022",
+      "responsibilities": [
+
+        "In Healthcare Data Engineering Team worked on optimizing Hadoop-based ETL pipelines (Hive) and clusters (HDFS) for pharmacy claims and patient data, boosting report efficiency and cluster stability.",
+        "Automated data ingestion and validation workflows using Java/Spring Boot and Unix shell scripts, ensuring HIPAA-compliant processing of sensitive healthcare data.",
+        "Developed PySpark ML models for fraud detection using Random Forest classifiers with feature engineering on claims history and patient demographics.",
+        "Migrated legacy on-premise datasets to Google BigQuery by designing partitioned tables and optimizing SQL queries to streamline claims analytics.",
+        "Collaborated with clinical analysts to implement statistical analyses (regression models, outlier detection) and preprocess clinical notes with Spark, enabling care gap analysis for high-risk patients.",
+        "Developed Spring Boot APIs to integrate Tableau Prep with EHR systems, simplifying access to patient utilization data for internal analysts."
+      ]
+    },
+    {
+      "title": "System Engineer",
+      "company": "Infosys",
+      "duration": "Jan 2021 – May 2021",
+      "responsibilities": [
+        "Collaborated with the Infosys Agile DevOps team to architect and deploy CI/CD pipelines in an open-source environment, streamlining deployments and reducing release cycles.",
+        "Managed Oracle and Microsoft SQL Server databases by creating and maintaining databases, users, roles, and security policies, ensuring optimal performance and data integrity."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Science in Computer Science",
+      "institution": "University of North Carolina at Charlotte",
+      "graduation_date": "May 2025",
+      "gpa": "3.8/4.0"
+    }
+  ],
+  "skills": {
+    "programming": ["Data Structures and Algorithms (DSA)","Java", "Python", "JavaScript", "TypeScript"],
+    "frameworks": ["Spring Boot", "Spring WebFlux", "FastAPI", "Next.js", "Node.js", "React", "Redux"],
+    "ai/ml & LLM's": ["Prompt Engineering", "LLM/RAG", "LangChain", "Deep/Reinforcement Learning", "Chroma DB", "MCP Servers", "Agent Development Kit(ADK)"],
+    "Database":["MySQL", "MongoDB", "PostgreSQL", "Redis", "DynamoDB"],
+    "Cloud & DevOps": ["Docker", "Kubernetes", "Apache Kafka", "Git", "GCP", "AWS", "CI/CD(Github Actions, Jenkins)", "Google PubSub"],
+    "Monitoring": ["Grafana", "Splunk", "Dynatrace", "Prometheus"]
+  },
+  "projects": [
+    {
+      "name": "Chat with Teja Sayya | RAG(Retrieval Augmented Generation)",
+      "description": "Built a RAG-based AI agent using LLM functionality and custom data, enabling scalable and context-aware conversational AI Agent",
+      "url": "https://vext-ai-agent-pcbe5guo6kzwsukxusepwp.streamlit.app/"
+    },
+    {
+      "name": "Custom MCP Server for AI Agents & Chatbot Assistants",
+      "description": "Designed and implemented a custom Model Context Protocol server to automate data segmentation, functioning as an intelligent chatbot assistant that reduced manual effort by 70%.",
+      "url": "https://github.com/tejasayya/SegmentMCP"
+    },
+    {
+      "name": "Real-Time Chat Application | Spring Boot, Web Sockets + React",
+        "description": "Developed a real-time chat application using Spring Boot, WebSockets, and React, enabling users to join chat rooms via unique room IDs and communicate seamlessly",
+        "url": "https://chatfront-latest.onrender.com/"
+    },
+    {
+      "name": "Alzheimer's Disease Analysis | Machine Learning",
+        "description": "Researched ML models to analyze the impact of various factors on Alzheimer's risk using Linear Regression, Random Forest, SVMs, and XGBoost",
+        "url": "https://github.com/tejasayya/Alzheimer-s-Disease-Analysis"
+    },
+    {
+      "name": "MakeItTalk | Deep Learning models",
+        "description": "On research paper 'MakeItTalk'. Converts an Image & Audio file into Facial Animation Video. Used Convolution Neural Networks(CNNs), Recurrent Neural Networks (RNNs), Generative Adversarial Networks (GANs), LSTM (Long Short-Term Memory) networks",
+        "url": "https://huggingface.co/spaces/TejaSayya/makeittalk-spaces"
+    },
+    {
+      "name": "Connect4 with AI | Alpha-Beta Pruning Search Algorithm",
+        "description": "Developed an AI-powered Connect Four game using Python and Pygame with interactive GUI. Implemented various algorithms like Minimax and Alpha-Beta Pruning",
+        "url": "https://github.com/tejasayya/connect4game"
+    },
+    {
+        "name": "Photo App | ReactJs",
+        "description": "Developed a scalable React-based photo sharing application with MongoDB as the database and Material UI for the frontend",
+        "url": "https://innominate.onrender.com/"
+    },
+    {
+      "name": "AI-Powered Agreement Risk Analyzer | Gemini AI",
+        "description": "SaaS Tool to extract key clauses, assess risks, and simplify document analysis with cutting-edge AI",
+        "url": "https://ai-powered-agreement-risk-analyzer-dep-fezgq2ajzhtwrfbixsyvrw.streamlit.app/"
+    },
+    {
+        "name": "Pixo.ai | Text 2 Image",
+        "description": "SaaS AI Tool to convert Text to Image",
+        "url": "https://pixo-ai.onrender.com/"
+    }
+  ],
+  "additional_capabilities": {
+      "system_design": [
+        "Build better innovative solutions for business problems",
+        "Handle concurrency and latency issues of applications",
+        "Solve production issues effectively",
+        "Rewrite better read-write strategies for databases"
+      ],
+      "open_source": {
+        "contributions": 2,
+        "gsoc_2025": true
+      },
+      "ai_ml_expertise": {
+        "agentic_workflows": true,
+        "frameworks": ["Agentic tools and frameworks"],
+        "transformer_architecture": "Understand backend Architecture of Transformers used in LLMs",
+        "domains": [
+          "Deep Learning",
+          "Reinforcement Learning",
+          "Parallel Processing",
+          "Supervised Learning",
+          "Unsupervised Learning"
+        ],
+        "models_libraries": [
+          "K-Means Clustering",
+          "Linear Regression",
+          "Polynomial regression",
+          "Decision Tree",
+          "Random forest",
+          "Q-Learning",
+          "CNN",
+          "GAN",
+          "Ensemble Learning"
+        ],
+        "current_research": "Training chain of models to build recommendation systems inspired by research papers and Meta's Recommendation system",
+        "ai_agents": {
+          "built": "AI Job Monitoring & Auto-Application Agent using LangChain and MCP servers",
+          "capabilities": [
+            "Tracks job postings",
+            "Extracts descriptions",
+            "Converts resume into ATS format",
+            "Applies automatically by answering application questions"
+          ],
+          "technologies": ["LangChain", "MCP servers", "Agent Development Kit (ADK)"]
+        },
+        "llm_rag_experience": "Built RAG-based AI agents using LLMs and custom data for scalable, context-aware conversational AI solutions",
+        "Custom MCP Servers": {   
+          "Built":"Built & Deployed custom MCP servers to automate Segmentation tasks using AI agents, Worked for my client Oracle, This solved their manual efforts of tagging large data sets, improving efficiency by 70%. I got Verbal recognition from Oracle and Infosys leadership for this",
+          "Technologies": ["MCP Servers", "LangChain", "AI Agents"],
+          "Capabilities": [
+            "Automates data segmentation tasks",
+            "Reduces manual tagging efforts",
+            "Enhances data processing efficiency"
+          ],
+          "Link": "https://github.com/tejasayya/SegmentMCP"
+      }
+    }
+}
+}
